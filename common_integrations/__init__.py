@@ -382,7 +382,22 @@ __all__ = [
     "compute_doc_fingerprint", "verify_document_integrity",
     "collect_host_telemetry",
     "deg_to_num", "num_to_deg",
-    "generate_hls_transcode_commands", "STANDARD_LADDER"
+    "generate_hls_transcode_commands", "STANDARD_LADDER",
+    # 54-64 new exports
+    "MoneyNode", "MoneyFlowEdge", "MoneyTrailGraph",
+    "evaluate_proof_contradictions", "correlate_spending_with_networth", "VERIFIED_ENTITY_NETWORTH_RECORDS",
+    "ProofDocumentClassifier", "ComputerVisionForensics", "compute_bytes_sha256", "compute_file_sha256",
+    "RULE_TO_MITRE", "MITRE_TACTIC_NAMES", "MitreAttackMatrixGenerator",
+    "CEL_POLICY_DEFINITIONS", "CELPolicyExporter",
+    "generate_gitops_remediation_plan",
+    "AuthenticatedIdentity", "APIKeyRecord", "EnterpriseAuthManager",
+    "ROLE_PLATFORM_ADMIN", "ROLE_SECURITY_ENGINEER", "ROLE_COMPLIANCE_AUDITOR", "ROLE_DEVOPS_OPERATOR", "ROLE_PERMISSIONS",
+    "MCPSecurityServer",
+    "TuluSymbol", "TuluPhoneticCodec", "detect_tigalari_mode", "unicode_to_custom", "custom_to_unicode", "generate_tigalari_svg_card",
+    "KannadaEnglishTranslator",
+    "canonicalize_artwork_state", "initialize_provenance", "append_provenance_checkpoint",
+    "verify_provenance_certificate", "rdp_simplify", "apply_anti_scrape_micro_shield",
+    "SAMPLE_CIRCULARS", "analyze_official_circular"
 ]
 
 # 49. Forensic Audit & Public Finance
@@ -414,4 +429,89 @@ from .media_stream_transcoder import (
     generate_hls_transcode_commands,
     STANDARD_LADDER
 )
+
+# 54. Forensic Money Trail & Proof Contradiction Engine
+from .forensic_money_trail import (
+    MoneyNode,
+    MoneyFlowEdge,
+    MoneyTrailGraph,
+    evaluate_proof_contradictions,
+    correlate_spending_with_networth,
+    VERIFIED_ENTITY_NETWORTH_RECORDS
+)
+
+# 55. Evidentiary CV & Proof Document Forensics
+from .cv_voucher_forensics import (
+    ProofDocumentClassifier,
+    ComputerVisionForensics,
+    compute_bytes_sha256,
+    compute_file_sha256
+)
+
+# 56. MITRE ATT&CK Container Matrix
+from .mitre_container_matrix import (
+    RULE_TO_MITRE,
+    MITRE_TACTIC_NAMES,
+    MitreAttackMatrixGenerator
+)
+
+# 57. Kubernetes Native CEL Policy Exporter
+from .k8s_cel_policy_exporter import (
+    CEL_POLICY_DEFINITIONS,
+    CELPolicyExporter
+)
+
+# 58. Shift-Left GitOps Remediation & PR Generator
+from .gitops_remediation_pr import (
+    generate_gitops_remediation_plan
+)
+
+# 59. Enterprise Multi-Tenant RBAC, JWT & SAML XMLDSig
+from .enterprise_sso_saml_rbac import (
+    AuthenticatedIdentity,
+    APIKeyRecord,
+    EnterpriseAuthManager,
+    ROLE_PLATFORM_ADMIN,
+    ROLE_SECURITY_ENGINEER,
+    ROLE_COMPLIANCE_AUDITOR,
+    ROLE_DEVOPS_OPERATOR,
+    ROLE_PERMISSIONS
+)
+
+# 60. Model Context Protocol (MCP) Security Server
+from .mcp_security_protocol import (
+    MCPSecurityServer
+)
+
+# 61. Tulu Discrete Phonetic Codec & Custom PUA Script Engine
+from .tulu_phonetic_codec import (
+    TuluSymbol,
+    TuluPhoneticCodec,
+    detect_tigalari_mode,
+    unicode_to_custom,
+    custom_to_unicode,
+    generate_tigalari_svg_card
+)
+
+# 62. Romanized Kannada -> English Translator
+from .kannada_english_translator import (
+    KannadaEnglishTranslator
+)
+
+# 63. Artwork Cryptographic Provenance & Anti-Scrape Shield
+from .sketch_provenance_shield import (
+    canonicalize_artwork_state,
+    initialize_provenance,
+    append_provenance_checkpoint,
+    verify_provenance_certificate,
+    rdp_simplify,
+    apply_anti_scrape_micro_shield
+)
+
+# 64. Official Circular & Eligibility Intelligence Parser
+from .circular_intelligence_parser import (
+    SAMPLE_CIRCULARS,
+    analyze_official_circular
+)
+
 

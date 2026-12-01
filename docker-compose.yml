@@ -252,3 +252,44 @@ services:
     ports: ["8167:8167"]
     restart: unless-stopped
 
+  # --- Enterprise Security, Forensics, Language, Provenance & System Services ---
+  k8s-mitre-cel-service:
+    build: ./k8s-mitre-cel-service
+    ports: ["8168:8168"]
+    restart: unless-stopped
+
+  k8s-mcp-gateway-service:
+    build: ./k8s-mcp-gateway-service
+    ports: ["8169:8169"]
+    restart: unless-stopped
+
+  forensic-money-trail-service:
+    build: ./forensic-money-trail-service
+    ports: ["8170:8170"]
+    restart: unless-stopped
+
+  tulu-speech-translator-service:
+    build: ./tulu-speech-translator-service
+    ports: ["8171:8171"]
+    restart: unless-stopped
+
+  circular-advisory-service:
+    build: ./circular-advisory-service
+    ports: ["8172:8172"]
+    restart: unless-stopped
+
+  sketch-provenance-service:
+    build: ./sketch-provenance-service
+    ports: ["8173:8173"]
+    restart: unless-stopped
+
+  jos-bootloader-sandbox-service:
+    build: ./jos-bootloader-sandbox-service
+    ports: ["8174:8174"]
+    restart: unless-stopped
+
+  live-traffic-guard-service:
+    build: ./live-traffic-guard-service
+    ports: ["8175:8175"]
+    restart: unless-stopped
+

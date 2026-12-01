@@ -1,6 +1,6 @@
 # Collected Microservices Suite
 
-A master repository of **48 production-ready microservices** extracted and modularized across all folders in the workspace, complete with standalone Dockerfiles, REST APIs, dependency manifests, and comprehensive documentation.
+A master repository of **56 production-ready microservices** extracted and modularized across all folders in the workspace, complete with standalone Dockerfiles, REST APIs, dependency manifests, and comprehensive documentation.
 
 > **Integrity Guarantee:** All original folders in the workspace remain 100% intact and untouched. All microservices are collected independently within `collected_microservices/`.
 
@@ -58,6 +58,14 @@ A master repository of **48 production-ready microservices** extracted and modul
 | 46 | `digidocs-verification-service` | Security & Audit | `digidocs` | 8165 | FastAPI / Cryptography | SHA-256 fingerprinting & digital document authenticity ledger |
 | 47 | `3d-geo-mapping-service` | Web Applications | `3dmap-main` | 8166 | NGINX Alpine / Three.js | Interactive 3D geospatial terrain viewer & map projection |
 | 48 | `multimedia-streaming-service` | Media & Streaming | `MultiMedia` | 8167 | FastAPI / Python | Adaptive bitrate video transcoding & HLS streaming catalog |
+| 49 | `k8s-mitre-cel-service` | Security & Audit | `K8S-security-assessment-main` | 8168 | FastAPI / PyYAML | MITRE ATT&CK Container Navigator, CEL admission policies & GitOps PRs |
+| 50 | `k8s-mcp-gateway-service` | Security & Audit | `native_K8S_scanner` | 8169 | FastAPI / Cryptography | JSON-RPC 2.0 MCP security gateway, multi-tenant RBAC, JWT & SAML |
+| 51 | `forensic-money-trail-service` | Security & Audit | `Public-gov` | 8170 | FastAPI / Python | 6-stage money trail DAG tracer, proof contradictions & voucher forensics |
+| 52 | `tulu-speech-translator-service` | AI & NLP | `Tulu_Model` | 8171 | FastAPI / Unicode 16.0 | Tulu 1-byte phonetic codec, Custom PUA script, SVG cards & KN->EN |
+| 53 | `circular-advisory-service` | AI & NLP | `news_portal` | 8172 | FastAPI / Python | Official circular deadline/stipend parser & CVE security radar |
+| 54 | `sketch-provenance-service` | Web Applications | `Sketch_sheet` | 8173 | FastAPI / SHA-256 | Artwork SHA-256 provenance hash-chain & RDP stroke simplifier |
+| 55 | `jos-bootloader-sandbox-service` | Infrastructure | `JOS` | 8174 | FastAPI / x86 Assembly | 16-bit x86 MBR boot sector analyzer & BIOS 0xAA55 signature verifier |
+| 56 | `live-traffic-guard-service` | Infrastructure | `live_page` | 8175 | Node.js / Express | Sliding-window rate limiter & rolling P50/P95/P99 latency telemetry |
 
 ---
 

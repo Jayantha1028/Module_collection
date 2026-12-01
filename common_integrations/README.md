@@ -1,6 +1,6 @@
 # Common Integrations Library (`common_integrations`)
 
-A comprehensive, zero-bloat, **100% self-contained** reusable Python library containing **48 domain modules**, algorithms, embedded reference datasets, and integration utilities extracted across every folder in the workspace. **No Docker, no containers, and no external workspace path dependencies required.**
+A comprehensive, zero-bloat, **100% self-contained** reusable Python library containing **64 domain modules**, algorithms, embedded reference datasets, and integration utilities extracted across every folder in the workspace. **No Docker, no containers, and no external workspace path dependencies required.**
 
 You can copy this folder directly into any project or install it locally:
 ```bash
@@ -10,7 +10,7 @@ pip install -e .
 
 ---
 
-## 📚 Complete Modules Directory (44 Modules)
+## 📚 Complete Modules Directory (64 Modules)
 
 ### 🛡️ Security, Compliance & Infrastructure Auditing
 | # | Module | Source Origin | Capabilities & Primary Functions |
@@ -79,6 +79,22 @@ pip install -e .
 | 46 | [`k8s_admission_patch.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/k8s_admission_patch.py) | `native_K8S_scanner` | Kubernetes `AdmissionReview` validator & RFC 6902 JSONPatch mutator |
 | 47 | [`ebpf_telemetry_parser.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/ebpf_telemetry_parser.py) | `native_K8S_scanner` | eBPF kernel syscall anomaly detector (`ptrace`, `/tmp` execution, C2 ports) |
 | 48 | [`sbom_layer_inspector.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/sbom_layer_inspector.py) | `native_K8S_scanner` | Pure-Python `dpkg`, Alpine `apk`, and `requirements.txt` SBOM package extractor |
+| 49 | [`government_transparency_auditor.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/government_transparency_auditor.py) | `Public-gov` | Benford's Law MAD compliance & KTPP tender-splitting detector |
+| 50 | [`document_signer_verifier.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/document_signer_verifier.py) | `digidocs` | SHA-256 document fingerprinting & integrity tamper verification |
+| 51 | [`system_metrics_telemetry.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/system_metrics_telemetry.py) | `System_optimizer` | Cross-platform CPU, RAM pressure, and disk telemetry collector |
+| 52 | [`map_tile_projector.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/map_tile_projector.py) | `3dmap-main` | WGS84 lat/lon $\leftrightarrow$ slippy map tile XYZ coordinate projector |
+| 53 | [`media_stream_transcoder.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/media_stream_transcoder.py) | `MultiMedia` | Adaptive bitrate ladder & multi-rendition HLS FFmpeg command generator |
+| 54 | [`forensic_money_trail.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/forensic_money_trail.py) | `Public-gov` | 6-stage `MoneyTrailGraph` DAG, statutory proof contradictions, net-worth correlator |
+| 55 | [`cv_voucher_forensics.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/cv_voucher_forensics.py) | `Public-gov` | Section 65B SHA-256 chain hashing, statutory voucher classifier & CV deskew/CLAHE |
+| 56 | [`mitre_container_matrix.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/mitre_container_matrix.py) | `K8S-security-assessment-main` | MITRE ATT&CK Containers Navigator v4.5 JSON layer & HTML heatmap generator |
+| 57 | [`k8s_cel_policy_exporter.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/k8s_cel_policy_exporter.py) | `K8S-security-assessment-main` | Kubernetes 1.28+ native CEL `ValidatingAdmissionPolicy` & Binding YAML exporter |
+| 58 | [`gitops_remediation_pr.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/gitops_remediation_pr.py) | `K8S-security-assessment-main` | Shift-left workload hardener, Kustomize strategic patch & PR Markdown builder |
+| 59 | [`enterprise_sso_saml_rbac.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/enterprise_sso_saml_rbac.py) | `native_K8S_scanner` | Multi-tenant 4-tier RBAC, HMAC API keys, strict HS256 JWT & SAML XMLDSig verifier |
+| 60 | [`mcp_security_protocol.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/mcp_security_protocol.py) | `native_K8S_scanner` | JSON-RPC 2.0 Model Context Protocol (MCP) security tool router for AI agents |
+| 61 | [`tulu_phonetic_codec.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/tulu_phonetic_codec.py) | `Tulu_Model` | Discrete 1-byte `TuluSymbol` codec, Unicode 16.0 $\leftrightarrow$ Custom PUA & SVG cards |
+| 62 | [`kannada_english_translator.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/kannada_english_translator.py) | `Tulu_Model` | CPU-only Romanized Kannada $\rightarrow$ English translator with Dravidian case stripping |
+| 63 | [`sketch_provenance_shield.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/sketch_provenance_shield.py) | `Sketch_sheet` | Artwork SHA-256 provenance hash-chain, RDP simplifier & anti-scrape micro-shield |
+| 64 | [`circular_intelligence_parser.py`](file:///Users/jayanthanayak/Side_task/collected_microservices/common_integrations/circular_intelligence_parser.py) | `news_portal` | Government/scholarship circular deadline, stipend, contact & rule extractor |
 
 ---
 

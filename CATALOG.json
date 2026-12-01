@@ -1,6 +1,6 @@
 {
   "catalog_version": "1.0.0",
-  "total_microservices": 48,
+  "total_microservices": 56,
   "collected_folder": "collected_microservices",
   "microservices": [
     {
@@ -434,6 +434,78 @@
       "category": "Media & Streaming",
       "health_url": "http://localhost:8167/health",
       "description": "Adaptive bitrate video transcoding job specifications, HLS/DASH manifest generation, and streaming catalog"
+    },
+    {
+      "name": "k8s-mitre-cel-service",
+      "port": 8168,
+      "source_folder": "K8S-security-assessment-main",
+      "stack": "FastAPI / PyYAML",
+      "category": "Security & Audit",
+      "health_url": "http://localhost:8168/health",
+      "description": "MITRE ATT&CK Container Navigator v4.5 layer exporter, K8s native CEL ValidatingAdmissionPolicy generator, and GitOps hardening PRs"
+    },
+    {
+      "name": "k8s-mcp-gateway-service",
+      "port": 8169,
+      "source_folder": "native_K8S_scanner",
+      "stack": "FastAPI / Cryptography / MCP",
+      "category": "Security & Audit",
+      "health_url": "http://localhost:8169/health",
+      "description": "JSON-RPC 2.0 Model Context Protocol (MCP) security scanner server and Multi-Tenant RBAC, HS256 JWT, and SAML XMLDSig gateway"
+    },
+    {
+      "name": "forensic-money-trail-service",
+      "port": 8170,
+      "source_folder": "Public-gov",
+      "stack": "FastAPI / Python",
+      "category": "Security & Audit",
+      "health_url": "http://localhost:8170/health",
+      "description": "Directed 6-stage public funds diversion DAG tracer, statutory proof contradiction engine, and OCR voucher forensics"
+    },
+    {
+      "name": "tulu-speech-translator-service",
+      "port": 8171,
+      "source_folder": "Tulu_Model",
+      "stack": "FastAPI / Unicode 16.0",
+      "category": "AI & NLP",
+      "health_url": "http://localhost:8171/health",
+      "description": "Tulu discrete 1-byte phonetic codec (0-255), Unicode 16.0 <-> Custom PUA converter, SVG script cards, and KN->EN translator"
+    },
+    {
+      "name": "circular-advisory-service",
+      "port": 8172,
+      "source_folder": "news_portal",
+      "stack": "FastAPI / Python",
+      "category": "AI & NLP",
+      "health_url": "http://localhost:8172/health",
+      "description": "Official scheme & scholarship circular intelligence parser alongside developer package CVE advisory radar"
+    },
+    {
+      "name": "sketch-provenance-service",
+      "port": 8173,
+      "source_folder": "Sketch_sheet",
+      "stack": "FastAPI / SHA-256",
+      "category": "Web Applications",
+      "health_url": "http://localhost:8173/health",
+      "description": "Cryptographic SHA-256 artwork provenance hash-chain ledger and Ramer-Douglas-Peucker vector stroke simplification"
+    },
+    {
+      "name": "jos-bootloader-sandbox-service",
+      "port": 8174,
+      "source_folder": "JOS",
+      "stack": "FastAPI / x86 Assembly",
+      "category": "Infrastructure & Reliability",
+      "health_url": "http://localhost:8174/health",
+      "description": "16-bit x86 MBR boot sector analyzer, BIOS 0xAA55 signature verifier, and QEMU launch inspector"
+    },
+    {
+      "name": "live-traffic-guard-service",
+      "port": 8175,
+      "source_folder": "live_page",
+      "stack": "Node.js / Express",
+      "category": "Infrastructure & Reliability",
+      "health_url": "http://localhost:8175/health",
+      "description": "High-throughput sliding-window API rate limiter and rolling P50/P95/P99 latency telemetry microservice"
     }
   ]
 }
